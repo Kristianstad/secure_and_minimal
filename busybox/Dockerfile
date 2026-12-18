@@ -1,5 +1,5 @@
 ARG SaM_REPO=${SaM_REPO:-ghcr.io/kristianstad/secure_and_minimal}
-ARG ALPINE_VERSION=${ALPINE_VERSION:-3.24}
+ARG ALPINE_VERSION=${ALPINE_VERSION:-3.25}
 
 FROM ${SaM_REPO}:alpine-${ALPINE_VERSION} AS alpine
 
